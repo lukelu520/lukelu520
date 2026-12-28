@@ -1,8 +1,8 @@
 # Luke Lu
 
-I’m the Lead Researcher at [RedMind Research](https://redmindresearch.org/people/luke-lu/). I study how to tell whether an AI agent finished its task, and how to train it when it falls short.
+I’m the Lead Researcher at [RedMind Research](https://redmindresearch.org/people/luke-lu/). I study where AI agents go wrong on multi-step tasks and which changes make them more reliable.
 
-## AI agent evaluation
+## AI agent evaluation and reliability
 
 **[Incognita](https://redmindresearch.org/research/incognita/)** — What happens when the person who knows the answer lacks permission to act? We test whether agents find the right people and make the requested change. [Read the preprint](https://arxiv.org/abs/2607.02975)
 
